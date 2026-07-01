@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Regenerable brand cache (may contain client assets — never publish)
+brands/
+
+# Per-run coordination + outputs
+.agents/
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
